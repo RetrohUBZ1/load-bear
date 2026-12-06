@@ -308,7 +308,7 @@ Things worth noticing about that loop:
 
 | # | Submission | Language / framework | Serving | Users |
 |---|-----------|----------------------|---------|------:|
-| | [python-stdlib-example](submissions/python-stdlib-example) | Python / http.server | Nginx | TBD (baseline) |
+| | [python-stdlib-example](submissions/python-stdlib-example) | Python / http.server | Nginx | 9,000 (baseline) |
 
 ## What's in the repo
 
