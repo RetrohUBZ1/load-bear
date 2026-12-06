@@ -14,8 +14,8 @@ try first.
 
 | | |
 |---|---|
-| Submissions open | December 5th, 2026 @16:00 |
-| Deadline | December 6th, 2026 @16,00 |
+| Submissions open | December 5th, 2026 @20:15 |
+| Deadline | December 6th, 2026 @20:15 |
 | Benchmark machine | 1 dedicated vCPU and 2 GB RAM, no swap, Ubuntu 24.04 x86_64 (a CPU-optimized 2 vCPU / 4 GB droplet, artificiallylimited) |
 | Load generators | two CPU-optimized 8 vCPU / 16 GB machines on the same private network |
 | Questions | open an issue |
